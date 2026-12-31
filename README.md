@@ -9,6 +9,7 @@ It also supports generating 3D models from 2D images.<br>
 
 Official page: [StableProjectorz](https://stableprojectorz.com/) <br>
 Our Discord server: [here](https://discord.gg/aWbnX2qan2)
+Latest version from Chris Hatfield's fork: [here](https://github.com/TheChrisHatfield/StableProjectorz/releases/tag/win64-installer-2026-12-02)
 
 <p align="center">
   <img src="Assets/_gm/Art/Previews/Github-title.png" width="100%" alt="StableProjectorz Banner" />
